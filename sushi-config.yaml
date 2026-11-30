@@ -8,11 +8,11 @@ canonical: https://fhir.ee/spd
 name: EE TIS IG Service Provider Directory
 title: SPD - Service Provider Directory
 description: Implementation guide for Service Provider Directory in Estonia
-status: draft # draft | active | retired | unknown
-version: 0.2.0
+status: active # draft | active | retired | unknown
+version: 1.0.0
 fhirVersion: 5.0.0 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2025+
-releaseLabel: draft #ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
+releaseLabel: trial-use #ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
 license: MIT # https://www.hl7.org/fhir/valueset-spdx-license.html
 jurisdiction: urn:iso:std:iso:3166#EST "Estonia" # https://www.hl7.org/fhir/valueset-jurisdiction.html
 publisher:
@@ -102,6 +102,7 @@ pages:
 #   validation: [allow-any-extensions, no-broken-links]
 parameters:
   display-warnings: true
+  apply: status
 #
 # ╭────────────────────────────────────────────menu.xml────────────────────────────────────────────╮
 # │ The menu property will be used to generate the input/menu.xml file. The menu is represented    │

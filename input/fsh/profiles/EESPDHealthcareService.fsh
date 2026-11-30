@@ -3,9 +3,9 @@ Parent: EEBaseHealthcareService
 Id: ee-spd-healthcare-service
 Title: "EE SPD HealthcareService"
 Description: "Teenus"
-//* ^version = "1.0.0"
+* ^version = "1.0.0"
 * ^status = #draft
-* ^date = "2025-05-14T11:51:42.3642317+00:00"
+* ^date = "2026-11-30T15:51:42.3642317+00:00"
 * extension 0..1
 * extension contains
     ExtensionEETISEffectivePeriod named validityTime 0..1

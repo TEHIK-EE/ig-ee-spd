@@ -3,9 +3,9 @@ Parent: EEBaseOrganization
 Id: ee-spd-organization
 Title: "EE SPD Organization"
 Description: "Asutus. Organization in SPD"
-//* ^version = "1.0.0"
+* ^version = "1.0.0"
 * ^status = #draft
-* ^date = "2025-05-14T11:51:42.3642317+00:00"
+* ^date = "2026-11-30T15:51:42.3642317+00:00"
 * identifier ^short = "Business registry code, VATin code or some other identifying code of organization must be here"
 * identifier ^definition = "Äriregistri kood, KMKR kood vm"
 * identifier.use 0..0
@@ -14,7 +14,6 @@ Description: "Asutus. Organization in SPD"
 * identifier.assigner 0..0
 * identifier.id 0..0
 * identifier.extension 0..0
-//* identifier.system ^binding.description = "Äriregistril https://fhir.ee/sid/org/est/br, KMKR puhul https://fhir.ee/sid/org/est/vatin"
 * alias 0..0
 * contained 0..0
 * extension 0..0
@@ -32,16 +31,10 @@ Description: "Asutus. Organization in SPD"
 * contact.telecom contains 
     phone 0..* and 
     email 0..*
-* contact.telecom[phone].system = #phone
-//* contact.telecom[phone].use = #work 1..1
-    //telecom[phone].system 1..1  
+* contact.telecom[phone].system = #phone 
 * contact.telecom[phone] ^short = "Telefoni number"
 * contact.telecom[email].system = #email
-//* contact.telecom[email].system 1..1 
 * contact.telecom[email] ^short = "E-Mail"
-//  * telecom 0..1 
-//  * telecom ^short = "phone, e-mail and/or fax of the organization must be provided"
-//  * telecom ^definition = "Asutuse kontakttelefoni number, e-posti aadress ja/või faksinumber."
 * contact.purpose 0..0
 * contact.name 0..0
 * contact.address 0..0
@@ -74,11 +67,9 @@ Description: "Asutus. Organization in SPD"
 * type[organizationType].coding.code 1..1
 * type[organizationType].coding.display 1..1
 * type[organizationType].text 0..0
-* type[hospitalType] ^short = "As long as there is no VS, use TEXT to describe the hospital type. FAKE codesystem is for slicing purposes. (ee |Taastusravihaigla| Keskhaigla| Üldhaigla| Piirkondlik haigla| Erihaigla| Hooldushaigla| Kohalik haigla| NB! Siin EI OLE loendit, kasutada text-i.)"
-//* type[hospitalType] from https://fhir.ee/ValueSet/medre-haigla-liik //.coding.system 
+* type[hospitalType] ^short = "As long as there is no VS, use TEXT to describe the hospital type. FAKE codesystem is for slicing purposes. (ee |Taastusravihaigla| Keskhaigla| Üldhaigla| Piirkondlik haigla| Erihaigla| Hooldushaigla| Kohalik haigla| NB! Siin EI OLE loendit, kasutada text-i.)" 
 * type[hospitalType].coding 0..0
 * type[hospitalType].text 1..1
-//* type[hospitalType].coding.display ^short = "medre-haigla-liik VS does NOT excist, use text"
 * name ^short = "Name of the organization. (ee Asutuse NIMETUS)"
 * name ^definition = "Asutuse NIMETUS."
 * qualification ^short = "Licence(s) to provide healthcare service. (ee TEGEVUSLUBA)"
@@ -95,9 +86,7 @@ Description: "Asutus. Organization in SPD"
 * qualification.extension 0..*
 * qualification.modifierExtension contains 
      ExtensionEETISSuspensionPeriod named licenceStopped 0..*
-//* qualification.extension[licenceStopped].url = "https://fhir.ee/StructureDefinition/ee-tis-effective-period"
 * qualification.modifierExtension[licenceStopped] ^short = "Period during which healthcare provision licence is STOPPED. (ee Tegevusloa peatamise periood. Ühe tegevusloa KÕIK peatamised lähevad kokku.)" 
-//* qualification.identifier.system ^binding.description = "TTO-del https://fhir.ee/sid/org/est/fi ja apteekidel https://fhir.ee/ra-kaitlejate-andmekogu vms "
 * qualification.identifier ^short = "Healthcareprovider identifier system must be ... pharmacy has no identifier system"
 * qualification.identifier ^slicing.discriminator.type = #value
 * qualification.identifier ^slicing.discriminator.path = "system"
@@ -109,16 +98,9 @@ Description: "Asutus. Organization in SPD"
 * qualification.identifier[hcpIdentifier].system = "https://fhir.ee/sid/org/est/fi" (exactly)
 * qualification.identifier[hcpIdentifier].value only string
 * qualification.identifier[pharmacyIdentifier] ^short = "Identifier of pharmacy licence. (ee Apteegi tegevusluba on KOLMEKOHALINE NUMBER mis erineb tegevuskoha koodist.)"
-//* qualification.identifier[pharmacyIdentifier].system = "https://fhir.ee/sid/org/est/pharm" (exactly)
 * qualification.identifier[pharmacyIdentifier].value only string
 * qualification.identifier[pharmacyIdentifier].system = "https://fhir.ee/sid/org/est/lnpharm" (exactly)
-//* qualification.identifier.system 1..1
-//* qualification.identifier.system ^short = "(ee TTO-del https://fhir.ee/sid/org/est/fi ja apteekidel https://fhir.ee/sid/org/est/pharm)"
-//* qualification.identifier.system from https://fhir.ee/sid/org/est/fi
-//* qualification.identifier.value 1..1
-//* qualification.identifier 1..1
 * qualification.identifier ^short = "Number of the licence. (ee TEGEVUSLOA NUMBER)"
-//* qualification.identifier ^definition = "TEGEVUSLOA NUMBER"
 * qualification.identifier.id 0..0
 * qualification.identifier.extension 0..0
 * qualification.identifier.use 0..0
@@ -133,7 +115,6 @@ Description: "Asutus. Organization in SPD"
 * qualification.period.extension 0..0
 * qualification.code ^short = "Field of services this licence allows. (ee TEGEVUSLOA LIIK)"
 * qualification.code ^definition = "TEGEVUSLOA LIIK. Terviseameti loend!"
-//* qualification.code from $tegevusloa-liik-vs or from $ravimiameti-apteegiteenuse-tegevusloa-liigi-tapsustus-VS
 * qualification.code.coding ^slicing.discriminator.type = #value
 * qualification.code.coding ^slicing.discriminator.path = "system"
 * qualification.code.coding ^slicing.rules = #open
@@ -141,10 +122,8 @@ Description: "Asutus. Organization in SPD"
     tto 0..* and
     pharmacy 0..*
 * qualification.code.coding[tto].system from $tegevusloa-liik-vs
-//* code.coding[role].system from $rollid-VS
 * qualification.code.coding[tto] ^short = "Tegevusloa liik (näiteks Eriarstiabi teenus, Iseseisva õendusabi osutamine jne)"
 * qualification.code.coding[pharmacy].system from $ravimiameti-apteegiteenuse-tegevusloa-liigi-tapsustus-VS
-//* code.coding[tor].system from $occupation-VS
 * qualification.code.coding[pharmacy] ^short = "Pharmacy licence. (Näiteks Haiglaapteek, Üldapteek või Veterinaarapteek)"
 * description 0..0
 * partOf 0..0

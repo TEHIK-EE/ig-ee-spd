@@ -10,16 +10,6 @@ Description: "Practitioner N99876"
 * identifier[+].system = "https://fhir.ee/sid/pro/est/pho"
 * identifier[=].value = "N99876"
 * identifier[=].period.start = "2012-01-12"
-/* qualification[specialty].code.coding[0].system = "https://fhir.ee/ValueSet/erialad" 
-* qualification[specialty].code.coding[0].code = #N100
-* qualification[specialty].code.coding[0].display = "Intensiivõendus"
-* qualification[specialty].code.coding[+].system = "https://fhir.ee/ValueSet/erialad" 
-* qualification[specialty].code.coding[+].code = #N300
-* qualification[specialty].code.coding[+].display = "Terviseõendus"
-* qualification[kutse].code.coding[0].system = $tervishoiutootaja-kutse-VS
-* qualification[kutse].code.coding[0].code = #E500 
-* qualification[kutse].code.coding[0].display = "õde"
-*/
 * qualification.extension[THTcode].url = "https://fhir.ee/spd/StructureDefinition/ee-tis-tht-code"
 * qualification.extension[THTcode].valueString = "N99876"
 * qualification[0].code.coding.system = $erialad

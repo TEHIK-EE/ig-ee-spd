@@ -3,9 +3,9 @@ Parent: EEBasePractitioner
 Id: ee-spd-practitioner-limited 
 Title: "EE SPD PractitionerLimited"
 Description: "Tervishoiutöötaja ilma identifikaatorita või ainult THT koodiga. Healthcare professional with no identificator or only THT code, no personal identification code."
-//* ^version = "1.0.0"
+* ^version = "1.0.0"
 * ^status = #draft
-* ^date = "2025-05-14T11:51:42.3642317+00:00"
+* ^date = "2026-11-30T15:51:42.3642317+00:00"
 * name only HumanName
 * name 1..1
 * name ^short = "First name and given name of healthcare professional"
@@ -24,22 +24,6 @@ Description: "Tervishoiutöötaja ilma identifikaatorita või ainult THT koodiga
 * identifier.use 0..0
 * identifier.type 0..0
 * identifier.assigner 0..0
-
-/** identifier ^slicing.discriminator.path = "system"
-* identifier ^slicing.rules = #open
-* identifier contains
-    personalIdentifier 0..0 and
-    specialistIdentifier 0..*
-//* identifier[personalIdentifier] ^short = "Personal identifier of healthcare professional"
-//* identifier[personalIdentifier] ^definition = "Tervishoiutöötaja (EE) isikukood"
-//* identifier[personalIdentifier].system = "https://fhir.ee/sid/pid/est/ni" (exactly)
-//* identifier[personalIdentifier].value only string
-* identifier[specialistIdentifier] ^short = "Specialist code assigned from Estonian Health Board consists of one capital letter and five numbers"
-* identifier[specialistIdentifier] ^definition = "Tervishoiutöötaja Terviseameti registri registreerimistõendi number. THT kood."
-* identifier[specialistIdentifier].system = "https://fhir.ee/sid/pro/est/pho" (exactly) 
-* identifier[specialistIdentifier].value only string
-* identifier[specialistIdentifier].period ^short = "Validity period (if applicable) of the specialist code"
-* identifier[specialistIdentifier].period ^definition = "Tervishoiutöötajatel Terviseameti registri registreerimistõendi kehtivus."*/
 * gender 0..0
 * qualification.id 0..0
 * qualification.modifierExtension 0..0

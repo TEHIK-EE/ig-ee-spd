@@ -3,13 +3,12 @@ Parent: EEBaseLocation
 Id: ee-spd-location
 Title: "EE SPD Location"
 Description: "TEGEVUSKOHT (näiteks korpus, osakond, korrus, palat jne). Location in SPD."
-//* ^version = "1.0.0"
+* ^version = "1.0.0"
 * ^status = #draft
-* ^date = "2025-05-14T11:51:42.3642317+00:00"
+* ^date = "2026-11-30T15:51:42.3642317+00:00"
 * extension 0..*
 * extension contains    
     ExtensionEETISEffectivePeriod named validityPeriod 0..1
-//* extension[validityPeriod].url = "https://fhir.ee/StructureDefinition/ee-tis-effective-period"
 * extension[validityPeriod] ^short = "Period when location is actively operating. (ee TEGEVUSKOHA KEHTIVUSE AJAVAHEMIK)"
 * status 0..1 
 * address ^short = "AdrId is mandatory. (ee address.type on alati physical, aadress.use on alati work ning address.country alati EE.)"
@@ -27,8 +26,6 @@ Description: "TEGEVUSKOHT (näiteks korpus, osakond, korrus, palat jne). Locatio
 * managingOrganization only Reference(EESPDOrganization)
 * managingOrganization 1..1
 * partOf only Reference(EESPDLocation)
-//* description ^short = "If location has no other characteristic"
-//* description ^definition = "Kui asukohta pole võimalik muul viisil kirjeldada."
 * contact 0..*
 * contact.telecom ^slicing.discriminator.type = #value
 * contact.telecom ^slicing.discriminator.path = "system"
