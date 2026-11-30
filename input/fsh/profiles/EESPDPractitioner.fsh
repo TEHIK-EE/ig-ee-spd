@@ -5,7 +5,7 @@ Title: "EE SPD Practitioner"
 Description: "Tervishoiutöötaja. (Nt TTOdes töötavad tervishoiutöötajad, võrdsustatud spetsialistid ja spetsialistid, TTOdes töötavad registraatorid/assistendid,
 Kiirabibrigaadi liikmed.) Healthcare professional as Practitioner in SPD"
 * ^version = "1.0.0"
-* ^status = #draft
+* ^status = #active
 * ^date = "2026-11-30T15:51:42.3642317+00:00"
 * name only HumanName
 * name 1..1

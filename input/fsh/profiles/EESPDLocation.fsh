@@ -4,7 +4,7 @@ Id: ee-spd-location
 Title: "EE SPD Location"
 Description: "TEGEVUSKOHT (näiteks korpus, osakond, korrus, palat jne). Location in SPD."
 * ^version = "1.0.0"
-* ^status = #draft
+* ^status = #active
 * ^date = "2026-11-30T15:51:42.3642317+00:00"
 * extension 0..*
 * extension contains    

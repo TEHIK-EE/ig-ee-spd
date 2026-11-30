@@ -4,7 +4,7 @@ Id: ee-spd-practitioner-limited
 Title: "EE SPD PractitionerLimited"
 Description: "Tervishoiutöötaja ilma identifikaatorita või ainult THT koodiga. Healthcare professional with no identificator or only THT code, no personal identification code."
 * ^version = "1.0.0"
-* ^status = #draft
+* ^status = #active
 * ^date = "2026-11-30T15:51:42.3642317+00:00"
 * name only HumanName
 * name 1..1

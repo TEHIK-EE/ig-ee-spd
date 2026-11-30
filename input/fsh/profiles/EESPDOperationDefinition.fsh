@@ -4,7 +4,7 @@ Id: ee-spd-operation-definition
 Title: "EE SPD OperationDefinition"
 Description: "Kirjeldab SPD poolt toetatud custom operatsiooni (nt PractitionerRole `$lookup`). Describes a custom operation supported by SPD, used for FHIR API discovery."
 * ^version = "1.0.0"
-* ^status = #draft
+* ^status = #active
 * ^date = "2026-11-30T15:51:42.3642317+00:00"
 * contained 0..0
 * extension 0..0
