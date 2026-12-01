@@ -1,7 +1,10 @@
 SPD tagastab kõik vead FHIR `OperationOutcome` ressursina. Iga viga kannab SPD-spetsiifilist koodi
 kujul `SPD-0NN`, mis on lisatud vastava `OperationOutcome.issue` elemendi diagnostikasse. HTTP
 vastuse staatuskood tuletatakse veakoodi tüübist (nt puuduv ressurss → 404, valideerimisviga → 400,
-sisemine viga → 500).
+konflikt → 409, sisemine viga → 500, ajutine viga → 503).
+
+Tüübiga `transient` vead (nt SPD-063, kui ressurssi muudetakse samal ajal teise päringuga) on ajutised:
+sama päringut võib mõne aja pärast uuesti saata.
 
 Näide vastusest, kui otsingul on kasutatud lubamatut parameetrit:
 
@@ -82,6 +85,9 @@ Näide vastusest, kui otsingul on kasutatud lubamatut parameetrit:
 | SPD-058 | exception | Litsentsi ${licenseCode} peatamiste täielikku hetktõmmist ei õnnestunud asendada: salvestati ${persisted} oodatud ${expected} tegevuskohast |
 | SPD-059 | exception | Litsentsi ${licenseCode} peatamiste täielikku hetktõmmist ei õnnestunud asendada: salvestati ${persisted} oodatud ${expected} tervishoiuteenuse tegevuskohast |
 | SPD-060 | exception | Asutuse ${organizationCode} täielikku autoriteetset tegevusloa hetktõmmist ei õnnestunud salvestada: oodati=${expected}, salvestati=${saved} |
+| SPD-061 | exception | Asutuse ${code} hierarhias on tsükkel või see on sügavam kui ${maxDepth} taset |
+| SPD-062 | invalid | Teenuseosutaja ressursi id-ga ${practitionerId} ei ole töötaja rolli ${roleId} teenuseosutaja |
+| SPD-063 | transient | Ressurssi muudetakse samaaegselt teise päringuga, proovige hiljem uuesti |
 
 Vt ka [Kontrollid ja terminoloogia](kontrollid.html) valideerimisreeglite konteksti kohta ja
 [Juhend arendajale](dev-juhend.html) üldiste päringu- ja muutmisreeglite kohta.
