@@ -747,14 +747,14 @@ HTTP/1.1 200 OK
             {
                 "url": "https://fhir.ee/base/StructureDefinition/ee-ads-adr-id",
                 "valueCoding": {
-                    "system": "https://fhir.ee/CodeSystem/ads-adr-id",
+                    "system": "https://fhir.ee/base/CodeSystem/ads-adr-id",
                     "code": "3449895"
                 }
             },
             {
                 "url": "https://fhir.ee/base/StructureDefinition/ee-ads-oid",
                 "valueCoding": {
-                    "system": "https://fhir.ee/CodeSystem/ads-oid",
+                    "system": "https://fhir.ee/base/CodeSystem/ads-oid",
                     "code": "ME01142691"
                 }
             },
