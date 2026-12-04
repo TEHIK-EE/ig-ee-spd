@@ -1,0 +1,9 @@
+{
+  "package-id": "ee.fhir.spd",
+  "version": "1.0.0",
+  "path": "https://fhir.ee/spd/1.0.0",
+  "status": "trial-use",
+  "sequence": "STU 1",
+  "desc": "Trial use release 1.0.0",
+  "first": true
+}

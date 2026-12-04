@@ -5,7 +5,7 @@
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
 id: ee.fhir.spd
 canonical: https://fhir.ee/spd
-name: EE TIS IG Service Provider Directory
+name: EETISIGServiceProviderDirectory
 title: SPD - Service Provider Directory
 description: Implementation guide for Service Provider Directory in Estonia
 status: active # draft | active | retired | unknown
@@ -27,7 +27,7 @@ publisher:
 dependencies:
   ee.fhir.base: 2.0.0
   ee.fhir.mpi: 1.5.0
-  hl7.fhir.uv.extensions: current
+  hl7.fhir.uv.extensions: 5.4.1
 #   hl7.fhir.us.core: 3.1.0
 #   hl7.fhir.us.mcode:
 #     id: mcode

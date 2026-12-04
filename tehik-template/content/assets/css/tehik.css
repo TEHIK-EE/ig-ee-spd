@@ -92,3 +92,17 @@ tbody tr:last-of-type {
     border-bottom: 2px solid #099eb0;
 }
 
+
+/* Search icon in the header. fhir2.base.template no longer loads cqf.css/hl7.css, which used to float it right */
+#hl7-search {
+    line-height: 50px;
+    float: var(--ig-right, right);
+    margin-top: 4px;
+}
+
+/* fhir.css fixes these code blocks at 650px, which widens profile tables (e.g. a Required Pattern shown as JSON)
+   beyond the page. cqf.css, which fhir.base.template loaded, used to override it */
+pre.json, pre.xml, pre.rdf {
+    width: 100%;
+    overflow: auto;
+}
