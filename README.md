@@ -4,6 +4,8 @@ This is FHIR IG for Service Provider Directory
 
 Continuous build is here: https://build.fhir.org/ig/TEHIK-EE/ig-ee-spd/ 
 
+The look of the IG (logo, colours, header) comes from [ig-template](https://github.com/TEHIK-EE/ig-template), set by `template` in [ig.ini](ig.ini).
+
 ## Releasing
 
 The CI build (build.fhir.org) is only a preview. A release is published by the central workflow in [HL7EE/fhir.ee](https://github.com/HL7EE/fhir.ee) and consists of:

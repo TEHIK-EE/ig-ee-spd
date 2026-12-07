@@ -77,6 +77,8 @@ pages:
     title: Allalaadimised
   contacts.md:
     title: Kontaktid
+  search.xml:
+    title: Otsing
   changes.xml:
     title: Muudatused
 
