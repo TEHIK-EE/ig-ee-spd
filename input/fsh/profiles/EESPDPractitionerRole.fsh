@@ -66,6 +66,10 @@ Description: "Tervishoiutöötaja roll. Practitioner role in SPD"
 * specialty.coding.extension 0..0
 * contact.address only EEBaseAddress
 * contact.address.extension[adsAdrId] 1..1
+* contact.address.extension[adsAdrId].valueCoding 1..1
+* contact.address.extension[adsAdrId].valueCoding.code 1..1
+* contact.address.extension[adsAdrId] ^short = "ADS address code (ADR ID) of the organization's place of business. Mandatory when address is given."
+* contact.address.extension[adsAdrId] ^definition = "Kontakti aadressi ADS kood (ADR ID). Kui kontaktil on aadress, on ADS kood kohustuslik; ilma koodita aadress lükatakse tagasi (SPD-064)."
 * contact ^short = "HCP's contact details in this particular organization and role. NB! For personal contact details use EESPDPractitioner."
 * contact ^definition = "Töötaja kontaktandmed selles konkreetses asutuses ja rollis; kontakttelefoni number, e-posti aadress ja/või faksinumber"
 * contact.address.use = #work
