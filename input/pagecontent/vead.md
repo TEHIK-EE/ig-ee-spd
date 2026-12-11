@@ -88,6 +88,7 @@ Näide vastusest, kui otsingul on kasutatud lubamatut parameetrit:
 | SPD-061 | exception | Asutuse ${code} hierarhias on tsükkel või see on sügavam kui ${maxDepth} taset |
 | SPD-062 | invalid | Teenuseosutaja ressursi id-ga ${practitionerId} ei ole töötaja rolli ${roleId} teenuseosutaja |
 | SPD-063 | transient | Ressurssi muudetakse samaaegselt teise päringuga, proovige hiljem uuesti |
+| SPD-064 | required | Kontaktis märgitud aadressil puudub ADS aadressi kood (ADR ID) |
 
 Vt ka [Kontrollid ja terminoloogia](kontrollid.html) valideerimisreeglite konteksti kohta ja
 [Juhend arendajale](dev-juhend.html) üldiste päringu- ja muutmisreeglite kohta.

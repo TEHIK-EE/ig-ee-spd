@@ -35,6 +35,8 @@ Rolli `active` väärtus arvutatakse värskelt ümber iga tavapärase (mitte `vr
 - Ametikoode (amet) tohib rollil olla korraga ainult üks; seda ei tohi eemaldada.
 - Tegevuskoht/aadress peab kuuluma muutja asutuse tegevuskohtade hulka: rolli tegevuskoha viide
   kontrollitakse koodiga `SPD-014`, kontakti aadress (ADR ID) koodiga `SPD-015`.
+- Kui kontaktil on aadress, peab sellel olema ADS kood (`ee-ads-adr-id` laiendi `valueCoding.code`).
+  Ilma koodita aadressiga päring lükatakse tagasi veaga `SPD-064` ja rolli andmeid ei muudeta.
 - Muutja asutus peab kattuma rolli asutusega, või muudatus tehakse iseenda andmete kohta
   (`SPD-016`/`SPD-036`/`SPD-037`).
 - Mitteaktiivset rolli ei ole lubatud muuta (`SPD-026`).

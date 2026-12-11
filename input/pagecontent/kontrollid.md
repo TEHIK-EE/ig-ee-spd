@@ -18,6 +18,7 @@
 |---|---|---|
 | `X-Road-Id` päis kohustuslik | Practitioner, PractitionerRole | `SPD-047` |
 | Ressurss peab kandma õiget FHIR profiili | Practitioner, PractitionerRole | `SPD-010` / `SPD-011` |
+| Kontakti aadressil peab olema ADS kood (ADR ID) | PractitionerRole | `SPD-064` |
 | Kontakti aadress peab kuuluma muutja asutuse tegevuskohtade hulka | Practitioner, PractitionerRole | `SPD-014` / `SPD-015` |
 | Roll peab olema seotud vähemalt ühe erialaga (v.a administratiivsed rollid) | PractitionerRole | `SPD-022` |
 | Muuta tohib ainult oma asutuse/enda andmeid | Practitioner, PractitionerRole | `SPD-016` / `SPD-036` / `SPD-037` |
